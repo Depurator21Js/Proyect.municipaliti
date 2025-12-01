@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/public/favicon.svg" type="image/svg+xml"> 
+    <!-- css -->
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/consultas/consultas.css">
+    <!-- js -->
+    <script type="module" src="/main.js"></script>
+    <script type="module" src="/function/extend/chat.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <title>Consultas - Preguntas Frecuentes</title>
+</head>
+<body>
+    <button id="open-dialog" popovertarget="my-dialog" title="Accesibilidad">
+        <svg>
+            <use xlink:href="/public/sprite.svg#accessible" />
+        </svg>
+    </button>
+
+    <section id="my-dialog" popover>
+        <p>Preferencias</p>
+        <button id="toggle-theme" class="a-button">
+            Cambiar tema
+            <div class="toggle-theme-icon" alt="sun"></div>
+        </button>
+        <button id="motion-toggle" class="a-button">Reducir animaciones</button>
+        
+        <p>Tamaño de Texto</p>
+        <button id="decrease-font" class="a-button" title="Desminuir el Tamaño del texto">A-</button>
+        <button id="increase-font" class="a-button" title="Aumentar el Tamaño del texto">A+</button>
+        <button id="restore-font" class="a-button" title="Restablecer el Tamaño del texto">A</button>
+
+		<button class="close-button" popovertarget="my-dialog" popovertargetaction="hide" title="Cerrar">
+            <svg  xmlns="http://www.w3.org/2000/svg"  width="40"  height="40"  viewBox="0 0 24 24"  fill="currentColor"  class="icon icon-tabler icons-tabler-filled icon-tabler-square-rounded-x"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .001l.318 .004l.616 .017l.299 .013l.579 .034l.553 .046c4.785 .464 6.732 2.411 7.196 7.196l.046 .553l.034 .579c.005 .098 .01 .198 .013 .299l.017 .616l.005 .642l-.005 .642l-.017 .616l-.013 .299l-.034 .579l-.046 .553c-.464 4.785 -2.411 6.732 -7.196 7.196l-.553 .046l-.579 .034c-.098 .005 -.198 .01 -.299 .013l-.616 .017l-.642 .005l-.642 -.005l-.616 -.017l-.299 -.013l-.579 -.034l-.553 -.046c-4.785 -.464 -6.732 -2.411 -7.196 -7.196l-.046 -.553l-.034 -.579a28.058 28.058 0 0 1 -.013 -.299l-.017 -.616c-.003 -.21 -.005 -.424 -.005 -.642l.001 -.324l.004 -.318l.017 -.616l.013 -.299l.034 -.579l.046 -.553c.464 -4.785 2.411 -6.732 7.196 -7.196l.553 -.046l.579 -.034c.098 -.005 .198 -.01 .299 -.013l.616 -.017c.21 -.003 .424 -.005 .642 -.005zm-1.489 7.14a1 1 0 0 0 -1.218 1.567l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.497 1.32l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.32 -1.497l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.497 -1.32l-1.293 1.292l-1.293 -1.292l-.094 -.083z" fill="currentColor" stroke-width="0" /></svg>
+        </button>
+    </section>
+
+    <div class="container-image">
+        <img src="/consultas/banner/faq-banner.jpg" class="static-image" alt="Fondo estático">
+    </div> 
+    <nav class="nav">
+        <a class="nav-a" href="/">Inicio</a>
+        <a class="nav-a" href="/quienes-somos/quienes-somos.html">Quienes Somos</a>
+        <a class="nav-a" href="/noticias/noticias.html">Noticias</a>
+        <a class="nav-a" href="/consultas/consultas.html">Consultas</a>
+    </nav>
+
+    <header class="header">
+        <h1 class="header-h1">Consultas y preguntas frequentes</h1>
+        <h2 class="header-h2">Consultale a un Chat IA</h2>
+    </header>
+    <section class="question-frequent">
+
+        <h1>Preguntas Frecuentes</h1>
+        <p>¿Tienes una consulta? Aquí encontrarás respuestas a las preguntas más comunes.</p>
+
+        <details>
+            <summary>¿Cuál es el número de seguridad?</summary>
+            <p>Agréganos en WhatsApp: +569 1234567</p>
+        </details>
+        <details>
+            <summary>¿Cuál es el recorrido de los buses eléctricos?</summary>
+            <p>Lo puede ver en el siguiente link: <a href="https://coquimbo.transporteinforma.cl/recorrido-de-buses-electricos-coquimbo-la-serena/" target="_blank" rel="noopener noreferrer">Buses eléctricos</a></p>
+        </details>
+        <details>
+            <summary>¿Cómo puedo pagar mis patentes?</summary>
+            <p>Puede pagar sus patentes en línea a través de nuestra página web o en las oficinas de atención al cliente.</p>
+        </details>
+        <details>
+            <summary>Permiso de circulacion documento que debes presentar</summary>
+            <b>Vehículos usados:</b>
+            <li>Permiso de circulación anterior.</li>
+            <li>Certificado de homologación (si corresponde), o revisión técnica vigente.</li>
+            <li>Póliza del seguro automotor obligatorio, que debe cubrir el período de vigencia del permiso de circulación. Revisa precios del SOAP.</li>
+            <li>Tarjeta de dominio o padrón, según inscripción en el Servicio de Registro Civil.</li>
+
+            <b>Vehículos nuevos: </b>
+            <li>Factura de compra (incluye la copia).</li>
+            <li>Inscripción en el Servicio de Registro Civil e Identificación (SRCeI).</li>
+            <li>Certificado de homologación (si corresponde) y certificado de normas de homologación.</li>
+            <li>Póliza de seguro automotor obligatorio con vigencia hasta el 31 de marzo del año siguiente.</li>
+            <li>Importante: los vehículos nuevos pagarán el permiso en forma proporcional a cada uno de los meses que faltan para completar el año.</li>
+
+            <b>Vehículos que no circulan durante el año:</b>
+
+            <p>Si el vehículo no ha circulado o no circulará durante todo el año, debes pagar un derecho municipal e indicar el motivo en una declaración jurada simple. 
+
+            Importante: el plazo vence el 30 de noviembre de cada año.</p>
+    </section>
+    <div class="border-chat"></div>
+    <section class="section-chatia">
+        <div class="card-chatia">
+            <div id="loading" style="display: none;">
+                <div class="spinner">
+                    <div class="spinner1"></div>
+                </div>
+            </div>
+
+            <div id="response"></div>
+
+            <input id="prompt" list="list" type="text" placeholder="Escribe tu consulta" spellcheck="false"></input><br>
+            <datalist id="list">
+                <option>Hola</option>
+                <option>Buenos días</option>
+                <option>Qué trámites puedo hacer</option>
+                <option>Horario de atención</option>
+                <option>Emergencia</option>
+                <option>Información de contacto</option>
+                <option>Ubicación</option>
+                <option>cómo estás?</option>
+            </datalist>
+
+            <button id="send" class="btn">
+                <svg height="24" width="24" fill="#FFFFFF" viewBox="0 0 24 24" data-name="Layer 1" id="Layer_1" class="sparkle">
+                    <path d="M10,21.236,6.755,14.745.264,11.5,6.755,8.255,10,1.764l3.245,6.491L19.736,11.5l-6.491,3.245ZM18,21l1.5,3L21,21l3-1.5L21,18l-1.5-3L18,18l-3,1.5ZM19.333,4.667,20.5,7l1.167-2.333L24,3.5,21.667,2.333,20.5,0,19.333,2.333,17,3.5Z"></path>
+                </svg>
+                <span class="text">Generate</span>
+            </button>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-info">
+            <h3 translate="no">MUNICIPALIDAD DE LA SERENA</h3>
+            <p>Teléfonos: +34 924 772 408</p>
+        </div>
+        <div class="follow-us">
+            <h3>SIGUENOS…</h3>
+            <div>
+                <a href="https://x.com/munilaserena" title="x.com" target="_blank">
+                        <svg width="30" height="30" title="">
+                            <use xlink:href="/public/sprite.svg#x" />
+                        </svg>
+                </a>
+                <a href="https://www.facebook.com/munilaserena" title="Facebook" target="_blank">
+                    <svg width="30" height="30">
+                        <use xlink:href="/public/sprite.svg#facebook" />
+                </svg></a>
+
+                <a href="https://www.instagram.com/muni_laserena" title="Instagram" target="_blank">
+                    <svg width="30" height="30">
+                        <use xlink:href="/public/sprite.svg#instagram" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="logo">
+            <svg width="100" height="100">
+                <use xlink:href="/public/sprite.svg#logo-la-serena" />
+            </svg>
+        </div>
+    </footer>
+</body>
+</html>

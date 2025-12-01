@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/public/favicon.svg" type="image/svg+xml"> 
+    <!-- css -->
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/index/css/index.css">
+    <!-- js -->
+    <script type="module" src="/main.js"></script>
+    <script type="module" src="/index/js/index.js"></script>
+    <script src="/function/extend/lordicon.js"></script>
+    <title>Inicio</title>
+</head>
+<body>
+    <button id="open-dialog" popovertarget="my-dialog" title="Accesibilidad">
+        <svg>
+            <use xlink:href="/public/sprite.svg#accessible" />
+        </svg>
+    </button>
+
+    <section id="my-dialog" popover>
+        <p>Preferencias</p>
+        <button id="toggle-theme" class="a-button">
+            Cambiar tema
+            <div class="toggle-theme-icon" alt="sun"></div>
+        </button>
+        <button id="motion-toggle" class="a-button">Reducir animaciones</button>
+        
+        <p>Tamaño de Texto</p>
+        <button id="decrease-font" class="a-button" title="Desminuir el Tamaño del texto">A-</button>
+        <button id="increase-font" class="a-button" title="Aumentar el Tamaño del texto">A+</button>
+        <button id="restore-font" class="a-button" title="Restablecer el Tamaño del texto">A</button>
+
+		<button class="close-button" popovertarget="my-dialog" popovertargetaction="hide" title="Cerrar">
+            <svg  xmlns="http://www.w3.org/2000/svg"  width="40"  height="40"  viewBox="0 0 24 24"  fill="currentColor"  class="icon icon-tabler icons-tabler-filled icon-tabler-square-rounded-x"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .001l.318 .004l.616 .017l.299 .013l.579 .034l.553 .046c4.785 .464 6.732 2.411 7.196 7.196l.046 .553l.034 .579c.005 .098 .01 .198 .013 .299l.017 .616l.005 .642l-.005 .642l-.017 .616l-.013 .299l-.034 .579l-.046 .553c-.464 4.785 -2.411 6.732 -7.196 7.196l-.553 .046l-.579 .034c-.098 .005 -.198 .01 -.299 .013l-.616 .017l-.642 .005l-.642 -.005l-.616 -.017l-.299 -.013l-.579 -.034l-.553 -.046c-4.785 -.464 -6.732 -2.411 -7.196 -7.196l-.046 -.553l-.034 -.579a28.058 28.058 0 0 1 -.013 -.299l-.017 -.616c-.003 -.21 -.005 -.424 -.005 -.642l.001 -.324l.004 -.318l.017 -.616l.013 -.299l.034 -.579l.046 -.553c.464 -4.785 2.411 -6.732 7.196 -7.196l.553 -.046l.579 -.034c.098 -.005 .198 -.01 .299 -.013l.616 -.017c.21 -.003 .424 -.005 .642 -.005zm-1.489 7.14a1 1 0 0 0 -1.218 1.567l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.497 1.32l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.32 -1.497l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.497 -1.32l-1.293 1.292l-1.293 -1.292l-.094 -.083z" fill="currentColor" stroke-width="0" /></svg>
+        </button>
+    </section>
+
+    
+    <div class="container-video">
+        <video autoplay muted loop>
+            <source src="/public/video/la-serena-bg.mp4" type="video/mp4">
+        </video>
+        <img src="/index/icons/bg-la-serena.jpg" class="static-image" alt="Fondo estático">
+    </div>
+
+    <nav class="nav">
+        <a class="nav-a" href="/">Inicio</a>
+        <a class="nav-a" href="/quienes-somos/quienes-somos.html">Quienes Somos</a>
+        <a class="nav-a" href="/noticias/noticias.html">Noticias</a>
+        <a class="nav-a" href="/consultas/consultas.html">Consultas</a>
+    </nav>
+
+    <header class="header">
+        <h1 class="header-h1" translate="no">Ilustre Municipalidad de La Serena</h1>
+        <div class="typewriter">
+            <span id="text"></span><span class="cursor">|</span>
+        </div>
+    </header>
+    <section class="section-card">
+        <a class="card card--whatsapp" href="https://api.whatsapp.com/send?phone=5691234567" target="_blank">
+            <div class="container-svg">
+                <svg width="70" height="70">
+                    <use xlink:href="/public/sprite.svg#shield-half" />
+                </svg>            </div>
+            <h3 class="card-h3">Seguridad</h3>
+            <p class="card-p">Whatsapp</p>
+            <p class="card-p-strong">+56 912345678</p>
+        </a>
+        <a class="card card--concejo" href="https://www.youtube.com/playlist?list=PLcyI03xWq5PSGHhbwSKp0nw0tKNPCt6RM" target="_blank">
+            <div class="container-svg">
+                <svg width="70" height="70">
+                    <use xlink:href="/public/sprite.svg#movie" />
+                </svg>
+            </div>
+            <h3 class="card-h3">Concejo Online</h3>
+            <p class="card-p-strong">Concejo Comunal</p>
+        </a>
+        <a class="card card--areas-verdes" href="https://mapas.laserena.cl/mapas/areas_verdes_licitadas/index.html#13/-29.9061/-71.2432" target="_blank">
+            <div class="container-svg">
+                <svg width="70" height="70">
+                    <use xlink:href="/public/sprite.svg#leaf" />
+                </svg>
+            </div>
+            <h3 class="card-h3">Areas Verdes</h3>
+            <p class="card-p-strong">Mapa de las areas verdes</p>
+        </a>
+    </section>
+        <section class="section-clima">
+            
+            <hr class="linea-bonita">
+            <!-- temperatura -->
+            <div id="contenedor">
+                
+                <div id="caja1">
+                    <h1 class="card-h3" id="temperatura-valor"></h1>
+                    <h1 class="card-h3" id="temperatura-descripcion"></h1>
+                </div>
+
+                <!-- Ubicación -->
+                <div id="caja2">
+                    <h1 class="card-h3" id="ubicacion"></h1>
+                    <img id="icono-animado" src="" alt="" height="58" width="58">
+                </div>
+
+                <!-- Velocidad del viento -->
+                <div id="caja3">
+                    <h1 class="card-h3">Velocidad del Viento</h1>
+                    <h1 id="viento-velocidad"></h1>
+                </div>
+            </div>
+            <!-- link de js -->
+            <script src="/CLIMA/clima.js"></script>
+
+            <hr class="linea-bonita">
+        </section>
+
+    <section class="section-noticias">
+        <!-- <a title="Ir a noticias" class="subtitle" href="/noticias/noticias.html">
+            <div>
+                Noticias 
+                <svg width="20" height="20">
+                    <use xlink:href="/public/sprite.svg#arrow" />
+                </svg>
+            </div>
+        </a> -->
+    </section>
+
+    <section class="section-tramites">
+        <h3 class="subtitle subtitle-tramites">Trámites</h3>
+        <div class="tramites-container">
+            <a class="tramite" target="_blank" href="https://ww18.e-com.cl/Pagos/PermisoCirculacion/renovacion/ecomv3/?id=5">
+                <lord-icon class="tramite-icon"
+                    src="/public/animation icons/njpauqoc.json"
+                    trigger="loop"
+                    delay="1000"
+                    state="loop-cycle"
+                    colors="primary:#fff,secondary:#A5EF6D"
+                    style="width:50px;height:50px">
+                </lord-icon>
+                <lord-icon class="tramite-icon-static" src="/public/animation icons/njpauqoc.json" colors="primary:#fff,secondary:#A5EF6D" style="width:50px;height:50px">
+                </lord-icon>
+                <p>Permiso de Circulación</p>
+            </a>
+            <a class="tramite" target="_blank" href="https://ww18.e-com.cl/Pagos/PermisoCirculacion/renovacion/ecomv4/vista/?id=5&plebcas=12&portal=%2728/01/2025%27&html=70&opc=1">
+                <lord-icon class="tramite-icon"
+                    src="/public/animation icons/njpauqoc.json"
+                    trigger="loop"
+                    delay="1000"
+                    state="loop-cycle"
+                    colors="primary:#fff,secondary:#A5EF6D"
+                    style="width:50px;height:50px">
+                </lord-icon>
+                <lord-icon class="tramite-icon-static" src="/public/animation icons/njpauqoc.json" colors="primary:#fff,secondary:#A5EF6D" style="width:50px;height:50px">
+                </lord-icon>
+                <p>Permiso de Circulacion <span>Exclusivo</span> Automotora</p>
+            </a>
+            <a class="tramite" target="_blank" href="https://ww18.e-com.cl/Pagos/PatentesComerciales/Pago%20Patentes/onlinev3/inicio.asp?codMunic=5">
+                <lord-icon class="tramite-icon"
+                    src="/public/animation icons/bduzytli.json"
+                    trigger="loop"
+                    delay="2000"
+                    colors="primary:#fff,secondary:#A5EF6D"
+                    style="width:50px;height:50px">
+                </lord-icon>
+                <lord-icon class="tramite-icon-static"
+                    src="/public/animation icons/bduzytli.json"
+                    colors="primary:#fff,secondary:#A5EF6D"
+                    style="width:50px;height:50px">
+                </lord-icon>
+                <p>Patente Comercial</p>
+            </a>
+            <a class="tramite" target="_blank" href="https://ww18.e-com.cl/Pagos/DerechodeAseo/onlinev3/inicio.asp?codMunic=5">
+                <lord-icon class="tramite-icon"
+                    src="/public/animation icons/jzinekkv.json"
+                    trigger="loop"
+                    delay="2000"
+                    colors="primary:#fff,secondary:#A5EF6D"
+                    style="width:50px;height:50px">
+                </lord-icon>
+                <lord-icon class="tramite-icon-static"
+                    src="/public/animation icons/jzinekkv.json"
+                    colors="primary:#fff,secondary:#A5EF6D"
+                    style="width:50px;height:50px">
+                </lord-icon>
+                <p>Derecho de aseo</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="section-visitas">
+        <h3 class="subtitle subtitle-visitas">Visitas Permanente</h3>
+        <a href="https://maps.app.goo.gl/GaLbj7CGqe5ARr5Z8" target="_blank">
+            <img class="img-vs-guiadas" src="/index/icons/Visitas_Guiadas_al_Estadio_La_Portada_02-04-2025_11_29.jpg" alt="Visitas guiadas">
+        </a>
+        <div>
+            <img class="img-vs-gm" src="/index/icons/banner_visita.jpg" alt="Panorama">
+        </div>
+    </section>
+
+    <section class="section-banners">
+        <h3>BANNER DE INTERES COMUNAL</h3>
+        <div>
+            <a target="_blank" href="https://www.registrocivil.cl/"><img src="/index/banner/gestion_servicios_publicos.jpg" alt="banner de interes comunal"></a>
+            <a target="_blank" href="https://www.chileatiende.gob.cl/fichas/102077-pension-garantizada-universal-pgu"><img src="/index/banner/banner_Consulta_de_datos_PGU.jpg" alt="Consulta de datos PGU"></a>
+            <a target="_blank" href="https://www.dicrep.cl/"><img src="/index/banner/banner_Credito_y_Remates_DIPREC.jpg" alt="Credito y Remates DIPREC"></a>
+            <a target="_blank" href="https://www.tgr.cl/contribuciones/#pagar-contribuciones-en-linea"><img src="/index/banner/banner_Cuotas_de_Contribuciones_TGR.png" alt="Cuotas de Contribuciones TGR"></a>
+            <a target="_blank" href="http://www.laserena.cl/DeptoSocial/departamento-social"><img src="/index/banner/banner_Departamento_Social_beneficios_Sociales.jpg" alt="Departamento Social beneficios Sociales"></a>
+            <a target="_blank" href="http://transparencia.laserena.cl/ptransact.php?n=64"><img src="/index/banner/banner_Historico_Cuentas_Públicas.jpg" alt="Historico Cuentas Públicas"></a>
+            <a target="_blank" href="http://transparencia.laserena.cl/ptransact.php?n=177"><img src="/index/banner/banner_Juntas_de_Vecinos.jpg" alt="Juntas de Vecinos"></a>
+            <a target="_blank" href="http://www.laserena.cl/seccion-de-la-mujer-y-equidad-de-genero#contratos"><img src="/index/banner/banner_Seccion_de_la_Mujer_Contrato_y_Finiquitos.jpg" alt="Seccion de la Mujer Contrato y Finiquitos"></a>
+            <a target="_blank" href="http://mapas.laserena.cl/mapas/areas_verdes_licitadas/index.html#13/-29.9061/-71.2433"><img src="/index/banner/banner_Áreas_Verdes.jpg" alt="Áreas Verdes"></a>
+            <a target="_blank" href="https://coquimbo.transporteinforma.cl/recorrido-de-buses-electricos-coquimbo-la-serena/"><img src="/index/banner/recorrido-micros-electricas.jpg" alt="Recorrido micros electricas"></a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-info">
+            <h3 translate="no">MUNICIPALIDAD DE LA SERENA</h3>
+            <p>Teléfonos: +34 924 772 408</p>
+        </div>
+        <div class="follow-us">
+            <h3>SIGUENOS…</h3>
+            <div>
+                <a href="https://x.com/munilaserena" title="x.com" target="_blank">
+                        <svg width="30" height="30" title="">
+                            <use xlink:href="/public/sprite.svg#x" />
+                        </svg>
+                </a>
+                <a href="https://www.facebook.com/munilaserena" title="Facebook" target="_blank">
+                    <svg width="30" height="30">
+                        <use xlink:href="/public/sprite.svg#facebook" />
+                </svg></a>
+
+                <a href="https://www.instagram.com/muni_laserena" title="Instagram" target="_blank">
+                    <svg width="30" height="30">
+                        <use xlink:href="/public/sprite.svg#instagram" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="logo">
+            <svg width="100" height="100">
+                <use xlink:href="/public/sprite.svg#logo-la-serena" />
+            </svg>
+        </div>
+    </footer>
+</body>
+</html>

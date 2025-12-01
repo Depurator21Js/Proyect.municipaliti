@@ -1,0 +1,175 @@
+.container-image {
+    
+    & .static-image {
+        position: absolute;
+        filter: brightness(60%);
+        height: 450px;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+    }
+}
+.question-frequent {
+  max-width: 65ch;
+  margin: auto;
+  padding: 1em 1em 2em 1em;
+  margin-top: 10em;
+
+  & h1 {
+    font-size: var(--size-h1);
+    color: light-dark(#000, #fff);
+  }
+
+  & p {
+    text-wrap: pretty;
+    padding: .3em 0 1.5em 0;
+  }
+
+  & details {
+      margin-block: 1em;
+      margin-block: 1lh;
+      text-wrap: pretty;
+      box-sizing: border-box;
+      border: 1px solid light-dark(#6d6c6c, #bdbdbd);
+      border-left: 7px solid light-dark(#17ee58 ,var(--green));
+      padding: .8em 1.5em;
+      border-radius: 5px;
+      margin-left: 1em;
+
+      & summary {
+        font-size: var(--size-h3);
+      }
+      & p a {
+        color: #5fb1bc;
+      }
+      & b {
+        display: block;
+        margin-bottom: 1em;
+        margin-top: 1em;
+      }
+  }
+}
+.border-chat{
+  border: 1px solid #adacac;
+  border-radius: 20px;
+  margin: 0 4em;
+}
+.section-chatia {
+    margin: 70px 0;
+    color: #fff;
+
+    & h2 {
+      text-align: center;
+      font-size: var(--size-h2);
+      color: light-dark(#000, #fff);
+    }
+
+    & .card-chatia {
+
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin: auto;
+
+        width: 90vw;
+        min-height: 254px;
+        background-color: light-dark(#bfbfbf, #1a1a1a);
+        transform: scale(0.98);
+        border-radius: 20px;
+        padding-top: 1em;
+        padding: 1em 16px;
+
+        & h2 {
+            font-size: var(--size-h2);
+            text-align: center;
+        }
+  }
+}
+#response {
+  padding: 0 2em;
+  padding-bottom: 1.4em;
+}
+#prompt {
+  resize: none;
+  border-radius: 12px;
+  padding: 20px;
+  border: none;
+  outline: none;
+  height: 30px;
+  font-size: .8em;
+  
+  width: 90%;
+  background-color: light-dark(#f0f0f0, #2a2a2a);
+}
+input::-webkit-calendar-picker-indicator {
+  display: none !important;
+}
+
+/* Loading */
+.spinner {
+    background-image: linear-gradient(#ba42ff 35%,#00e1ff);
+    width: 20px;
+    height: 20px;
+    animation: spinning82341 1.7s linear infinite;
+    border-radius: 10px;
+    filter: blur(0.5px);
+    box-shadow: 0 -1px 4px #ba42ff, 0 1px 4px #00e1ff;
+}
+
+.spinner1 {
+    background-color: #242424;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    filter: blur(2px);
+}
+
+@keyframes spinning82341 {
+    to { transform: rotate(360deg) }
+}
+/****** Button ********/
+/* From Uiverse.io by AlimurtuzaCodes */ 
+.btn {
+    border: none;
+    width: 10em;
+    height: 4em;
+    border-radius: 3em;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background: #1C1A1C;
+    cursor: pointer;
+    transition: all 450ms ease-in-out;
+  }
+  
+  .sparkle {
+    fill: #AAAAAA;
+    transition: all 800ms ease;
+  }
+  
+  .text {
+    font-weight: 600;
+    color: #AAAAAA;
+    font-size: 1em;
+  }
+  
+  .btn:hover {
+    background: linear-gradient(0deg,#A47CF3,#683FEA);
+    box-shadow: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.4),
+    inset 0px -4px 0px 0px rgba(0, 0, 0, 0.2),
+    0px 0px 0px 4px rgba(255, 255, 255, 0.2),
+    0px 0px 180px 0px #9917FF;
+    transform: translateY(-2px);
+  }
+  
+  .btn:hover .text {
+    color: white;
+  }
+  
+  .btn:hover .sparkle {
+    fill: white;
+    transform: scale(1.2);
+  } 

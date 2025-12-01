@@ -1,0 +1,320 @@
+/* como desativar las animaciones 
+- Definir variables en la raiz del documento que sean las normales las que tiene animacion
+Despues cambiar esas variables dentro de la clase '.reduce-motion' para que no tenga animacion y
+ademas agregar en la raiz del documento la la media query `@media (prefers-reduced-motion: reduce) {}`
+con los mismo valores que la clase '.reduce-motion'
+*/
+:root {
+	--red: #FF5A3D;
+	--green: #A5EF6D;
+	--green-light: #CCEF6D;
+	--gray: #222222;
+	--gray-header: #2F2F2F;
+    
+    --size-h1: clamp(1rem, 2vw + 1rem, 2.8rem);
+    --size-h2: clamp(1rem, 2vw + 1rem, 2.2rem);
+    --size-h3: clamp(1rem, 2vw + 1rem, 1.4rem);
+    --size-nav-a: clamp(.4rem, 2vw + .8rem, 2rem);
+
+    --font-content: -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans", Segoe UI, Helvetica, Arial, sans-serif;
+
+    --reduce-m-sun: url('/public/animation icons/sun-montion.svg');
+    --reduce-m-moon: url('/public/animation icons/moon-motion.svg');
+
+    color-scheme: light;
+    font-size: clamp(1rem, 1.5vw + 0.75rem, 1.25rem);
+}
+/* dark mode */
+.dark {
+    color-scheme: dark;
+}
+/* accessible button */
+:root.reduce-motion * {
+  transition: none !important;
+  animation: none !important;
+}
+#open-dialog {
+    box-sizing: border-box;
+    position: fixed;
+    bottom: .5rem;
+    right: .5rem;
+    z-index: 1;
+
+    background-color: #9f23aa;
+    color: light-dark(#fff,#fff);
+    border-radius: 50%;
+    margin: auto;
+    padding: 0;
+    border: none;
+
+    width: 45px;
+    height: 45px;
+
+    @media (max-width: 480px) { bottom: 1rem; right: 1rem; transform: scale(0.9);}
+
+    & svg {
+        position: absolute;
+        width: 55px;
+        height: 55px;
+        top: -5px;
+        left: -5px;
+    }
+}
+#my-dialog:popover-open  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+
+    min-width: 200px;
+    padding: 20px;
+    position: fixed;
+    inset: unset;
+    bottom: 5px;
+    right: 5px;
+    
+    border-style: none;
+    background-color: light-dark(rgb(185, 185, 185), #1E1E1E);
+    backdrop-filter: blur(30px) saturate(1.5);
+    border-radius: 12px;
+    border: #000 solid 1px;
+
+    @media (prefers-reduced-motion: reduce) {
+        background-color: rgb(255, 255, 255);
+        backdrop-filter: none;
+    }
+
+    &::backdrop {
+        background: transparent;
+    }
+
+    .a-button {
+        padding: .3em .7em;
+        border-radius: 12px;
+        background-color: light-dark(#2563EB,#374151);
+        border: none;
+        cursor: pointer;
+        font-size: 24px;
+        width: -webkit-fill-available;
+        color: light-dark(#fff,#fff);
+    }
+
+
+    & #toggle-theme{
+        display: flex;
+        align-items: center;
+        
+        cursor: pointer;
+
+
+        & .toggle-theme-icon {
+            width: 50px;
+            height: 50px;
+            background-image: var(--reduce-m-sun);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        
+            @media (prefers-reduced-motion: reduce) {
+                --reduce-m-sun: url('/public/animation icons/sun.svg');
+            }
+        }
+
+
+        & .toggle-theme-icon-dark {
+            background-image: var(--reduce-m-moon);
+        
+            @media (prefers-reduced-motion: reduce) {
+                --reduce-m-moon: url('/public/animation icons/moon.svg');
+            }
+        }
+    }
+
+
+    & #motion-toggle {
+        margin: 10px 0;
+        cursor: pointer;
+    }
+
+    & p {
+        font-weight: bold;
+        margin-top: 15px;
+        font-size: 20px;
+        text-align: center;
+        margin: 10px 0;
+    }
+    & .close-button {
+        padding: 3px;
+        margin-top: 15px;
+        border-radius: 16px;
+       
+        color: #fff;
+        background-color: var(--red);
+        cursor: pointer;
+        border: none;
+    }
+}
+.reduce-motion #my-dialog:popover-open {
+        backdrop-filter: none;
+
+        & .a-button {
+            padding: .3em .7em;
+            border-radius: 12px;
+            background-color: light-dark(#0A84FF,#0A84FF);
+            border: none;
+            cursor: pointer;
+            font-size: 24px;
+        }
+        & p {
+            text-shadow: none;
+        }
+}
+.reduce-motion .toggle-theme-icon {
+   --reduce-m-sun: url('/public/animation icons/sun.svg');
+}
+.reduce-motion .toggle-theme-icon-dark {
+    --reduce-m-moon: url('/public/animation icons/moon.svg');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-content);
+}
+
+.nav {
+    position: relative;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+
+    font-size: var(--size-nav-a);
+    padding-top: 1.2em;
+    
+
+    & .nav-a {
+        color: #fff;
+        text-decoration: none;
+        position: relative;
+        margin: 10px;
+
+        &::before {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #fff;
+            transition: width .3s;
+
+            @media (prefers-reduced-motion: reduce) {
+                transition: none;
+            }
+        }
+
+        &:hover::before {
+            width: 100%;
+        }
+    }
+}
+
+.reduce-motion .nav-a {
+    &::before {
+        transition: none;
+    }
+}
+
+.header {
+    position: relative;
+
+    top: 50px;
+    text-align: center;
+
+    & .header-h1 {
+        font-size: var(--size-h1);
+        color: #fff;
+        padding: 0 1rem;
+        font-weight: 700;
+    }
+    .typewriter {
+        font-family: monospace;
+        font-style: bold;
+        font-size: var(--size-h2);
+        white-space: wrap;
+        overflow: hidden;
+        display: inline-block;
+        color: light-dark(#fff, #fff);
+
+        @media (prefers-reduced-motion: reduce) {
+            display: none;
+        }
+    }
+
+    .cursor {
+        display: inline-block;
+        animation: blink 0.7s infinite;
+    }
+
+    @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+    }
+}
+
+.reduce-motion .typewriter {
+  display: none;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    margin-top: 6em;
+    background-color: var(--gray);
+    color: #fff;
+
+    padding: 10px 2em;
+
+    @media (width <= 480px) {
+        flex-direction: column;
+        align-items: center;
+    }
+    & .footer-info {
+        
+        & h3 {
+            text-wrap: balance;
+            max-width: 200px;
+        }
+    }
+
+
+    & .follow-us {
+
+        & h3 {
+            text-align: center;
+        }
+
+        & img, svg {
+            width: 30px;
+            height: auto;
+            padding: 5px;
+        }
+
+        & div {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+    }
+
+    
+    & .logo {
+        margin: auto 0;
+    }
+}

@@ -1,0 +1,90 @@
+.nav {
+    background-color: #000;
+}
+
+#container {
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 10px;
+}
+
+#cont-1, #cont-2, #cont-3 {
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 20%;
+    width: 200px;
+    height: 200px;
+}
+
+#cont-1 {
+    background-color: rgba(0,0,0,0.767);
+    color:azure;    
+}
+#cont-2 {
+    background-color: darkslateblue;
+    color:azure;    
+}
+#cont-3 {
+    background-color: #2ab2ea;
+    color:azure;    
+}
+
+/* Estilos generales del body admin */
+.admin_body {
+    background-image: url("../img/FFAL2CZX0AEHpNo.jpeg");  
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor del formulario */
+.card-body {
+    background-color: rgba(255, 255, 255, 0.85); /* Fondo blanco semitransparente */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* Estilo para los inputs */
+.form-group input,
+.form-group textarea {
+    width: 400px;
+    font-size: 1.2rem;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* Estilo para el botón */
+button {
+    font-size: 1.2rem;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.volver{
+    font-size: 1.2rem;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 200px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}

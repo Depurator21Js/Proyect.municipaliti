@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/public/favicon.svg" type="image/svg+xml">
+  <!-- css -->
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/quienes-somos/css/qsomos.css">
+  <!-- js -->
+  <script type="module" src="/main.js"></script>
+  <script type="module" src="/quienes-somos/js/quienes-somos.js"></script>
+  <!-- gsap -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="./js/gsap.min.js"></script>
+  <script src="./js/SplitText.min.js"></script>
+  <script src="./js/ScrollTrigger.min.js"></script>
+  <title>¿Quienes Somos? y ¿Donde estamos?</title>
+</head>
+
+<body>
+    <button id="open-dialog" popovertarget="my-dialog" title="Accesibilidad">
+        <svg>
+            <use xlink:href="/public/sprite.svg#accessible" />
+        </svg>
+    </button>
+
+    <section id="my-dialog" popover>
+        <p>Preferencias</p>
+        <button id="toggle-theme" class="a-button">
+            Cambiar tema
+            <div class="toggle-theme-icon" alt="sun"></div>
+        </button>
+        <button id="motion-toggle" class="a-button">Reducir animaciones</button>
+        
+        <p>Tamaño de Texto</p>
+        <button id="decrease-font" class="a-button" title="Desminuir el Tamaño del texto">A-</button>
+        <button id="increase-font" class="a-button" title="Aumentar el Tamaño del texto">A+</button>
+        <button id="restore-font" class="a-button" title="Restablecer el Tamaño del texto">A</button>
+
+
+		    <button class="close-button" popovertarget="my-dialog" popovertargetaction="hide" title="Cerrar">
+            <svg  xmlns="http://www.w3.org/2000/svg"  width="40"  height="40"  viewBox="0 0 24 24"  fill="currentColor"  class="icon icon-tabler icons-tabler-filled icon-tabler-square-rounded-x"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 2l.324 .001l.318 .004l.616 .017l.299 .013l.579 .034l.553 .046c4.785 .464 6.732 2.411 7.196 7.196l.046 .553l.034 .579c.005 .098 .01 .198 .013 .299l.017 .616l.005 .642l-.005 .642l-.017 .616l-.013 .299l-.034 .579l-.046 .553c-.464 4.785 -2.411 6.732 -7.196 7.196l-.553 .046l-.579 .034c-.098 .005 -.198 .01 -.299 .013l-.616 .017l-.642 .005l-.642 -.005l-.616 -.017l-.299 -.013l-.579 -.034l-.553 -.046c-4.785 -.464 -6.732 -2.411 -7.196 -7.196l-.046 -.553l-.034 -.579a28.058 28.058 0 0 1 -.013 -.299l-.017 -.616c-.003 -.21 -.005 -.424 -.005 -.642l.001 -.324l.004 -.318l.017 -.616l.013 -.299l.034 -.579l.046 -.553c.464 -4.785 2.411 -6.732 7.196 -7.196l.553 -.046l.579 -.034c.098 -.005 .198 -.01 .299 -.013l.616 -.017c.21 -.003 .424 -.005 .642 -.005zm-1.489 7.14a1 1 0 0 0 -1.218 1.567l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.497 1.32l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.32 -1.497l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.497 -1.32l-1.293 1.292l-1.293 -1.292l-.094 -.083z" fill="currentColor" stroke-width="0" /></svg>
+        </button>
+    </section>
+
+  <div class="container-image">
+    <img src="/quienes-somos/media/faro-bg.jpg" class="static-image" alt="Fondo estático">
+  </div>
+
+  <nav class="nav">
+    <a class="nav-a" href="/">Inicio</a>
+    <a class="nav-a" href="/quienes-somos/quienes-somos.html">Quienes Somos</a>
+    <a class="nav-a" href="/noticias/noticias.html">Noticias</a>
+    <a class="nav-a" href="/consultas/consultas.html">Consultas</a>
+  </nav>
+
+  <header class="header">
+    <h1 class="header-h1">QUIENES SOMOS Y DONDE ESTAMOS</h1>
+    <h2 class="header-h2">Ilustre Municipalidad de La Serena</h2>
+  </header>
+
+  <main class="main">
+    <div class="container-qsomos">
+      <h2 class="qsomos-h2">Quienes somos</h2>
+      <p class="section-quienes-somos-p">Tras la fundación de la ciudad de Santiago, Pedro de Valdivia vio surgir la necesidad de consolidar su empresa de conquista a través de la mantención de un contacto permanente con el Virreinato del Perú. Para ello, necesitaba contar con un lugar de avanzada donde sus tropas pudieran descansar y alimentarse. Nace así La Serena, la segunda ciudad más antigua de Chile, la cual fue fundada por el capitán Juan Bohón con el nombre de Villanueva de La Serena, el 4 de septiembre de 1544.
+</p>
+      <p class="section-quienes-somos-p">Cinco años más tarde, después de su fundación, y cuando recién comenzaba a cimentar su historia, una sublevación de los indígenas provoca la muerte a casi todos los españoles, destruyendo e incendiando al poblado en respuesta a los abusos y ruptura cultural que sufrían. El 26 de agosto de 1549, Pedro de Valdivia ordena al capitán Francisco de Aguirre refundar la ciudad bajo el nombre de San Bartolomé de La Serena (patrono de la ciudad), en el mismo lugar donde hoy se levanta la Plaza de Armas.</p>
+      <p class="section-quienes-somos-p">Actualmente, la ciudad disfruta de un estilo arquitectónico propio, lo que la caracteriza frente a las demás ciudades del país, conservando antiguas construcciones de estilo colonial, siendo muchas de ellas importantes Monumentos Nacionales. Hoy La Serena experimenta un marcado desarrollo en torno al turismo. Sobresale su gran variedad de recursos culturales y naturales, entre los que se encuentran hermosas playas totalmente descontaminadas a lo largo de la atractiva Avenida del Mar, aire puro, clima ideal y atractivos lugares para disfrutar; avenidas, parques, valles, etc. Todo ello se conjuga con la presencia cultural a través de la existencia de museos, arquitectura, observatorios astronómicos, artesanía y folclore.
+</p>
+    </div>
+
+  <div class="video-book">
+    <video autoplay muted loop src="/quienes-somos/media/bg-book.mp4"></video>
+    <img src="/quienes-somos/media/image-book.webp" alt="imagen de un libro">
+  </div>
+
+  </main>
+  <section class="donde-estamos">
+    <div>
+      <h2>Donde estamos</h2>
+      <h3>Municipalidad</h3>
+      <p>Arturo Prat 451, La Serena</p>
+      <h3>Teléfono</h3>
+      <p>(051) 2 206 600</p>
+      <h3>Horario de atención</h3>
+      <p>Lunes a Viernes de 08:30 a 14:00 horas</p>
+    </div>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3458.684456805215!2d-71.25320262517143!3d-29.902191474995565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9691ca7a69eaa2f5%3A0xe4b7b955a6271dea!2sMunicipalidad%20de%20La%20Serena!5e0!3m2!1ses-419!2scl!4v1748971625324!5m2!1ses-419!2scl"
+      width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+    <footer class="footer">
+        <div class="footer-info">
+            <h3 translate="no">MUNICIPALIDAD DE LA SERENA</h3>
+            <p>Teléfonos: +34 924 772 408</p>
+        </div>
+        <div class="follow-us">
+            <h3>SIGUENOS…</h3>
+            <div>
+                <a href="https://x.com/munilaserena" title="x.com" target="_blank">
+                        <svg width="30" height="30" title="">
+                            <use xlink:href="/public/sprite.svg#x" />
+                        </svg>
+                </a>
+                <a href="https://www.facebook.com/munilaserena" title="Facebook" target="_blank">
+                    <svg width="30" height="30">
+                        <use xlink:href="/public/sprite.svg#facebook" />
+                </svg></a>
+
+                <a href="https://www.instagram.com/muni_laserena" title="Instagram" target="_blank">
+                    <svg width="30" height="30">
+                        <use xlink:href="/public/sprite.svg#instagram" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="logo">
+            <svg width="100" height="100">
+                <use xlink:href="/public/sprite.svg#logo-la-serena" />
+            </svg>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+header {
+    text-align: center;
+
+    & h1 {
+        font-size: var(--size-h1);
+    }
+
+    & h2 {
+        color: light-dark(#fff, #fff);
+        font-size: var(--size-h2);
+    }
+}
+.container-image {
+    
+    & .static-image {
+        position: absolute;
+        filter: brightness(60%);
+        height: 450px;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+    }
+}
+.video-book {
+    margin-left: 20px;
+    width: 400px;
+    height: 500px;
+
+    & video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        @media (prefers-reduced-motion: reduce) {
+            display: none;
+        }
+    }
+
+    & img {
+        display: none;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        @media (prefers-reduced-motion: reduce) {
+            display: block;
+        }
+    }
+}
+.reduce-motion .video-book video {
+    display: none;
+}
+.reduce-motion .video-book img {
+    display: block;
+}
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 2em;
+    flex-wrap: wrap;
+
+    margin-top: 200px;
+    
+    & .container-qsomos {
+        width: 400px;
+        margin-right: 20px;
+
+        & .qsomos-h2 {
+            font-size: var(--size-h2);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        & .section-quienes-somos-p {
+            margin-block: 1em;
+            margin-block: 1lh;
+            text-wrap: pretty;
+        }
+    }
+}
+.donde-estamos {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    flex-wrap: wrap;
+
+    & h2 {
+        font-size: var(--size-h2);
+        margin: 0;
+        margin-bottom: 30px;
+    }
+
+    & h3 {
+        font-size: clamp(1rem, 2vw + 1rem, 1rem);
+    }
+    & p {
+        margin-bottom: 40px;
+    }
+    & iframe {
+        margin-left: 20px;
+        margin-top: 60px;
+    }
+}
